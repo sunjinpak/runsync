@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chart your weekly mileage | RunnerSync</title><link rel="stylesheet" href="style.css?v=20261123a"></head><body>
+<nav><div class="wrap"><a class="brand" href="./"><img src="img/icon-168.png" alt="">RunnerSync</a><a href="./#guides">Guides</a><a href="help.html">Help</a></div></nav>
+<main class="wrap">
+<h1>Chart your weekly mileage</h1>
+<p class="lead">Total running distance per week is the number most training plans are built on. Here is how to get it from workouts.csv.</p>
+<figure><img src="img/weekly-miles.png" alt="Bar chart of weekly running miles rising from about 17 to 34 over 12 weeks, with a lower week in the middle"><figcaption>Made from the <a href="sample/workouts-sample.csv">sample file</a>. You can follow along with it.</figcaption></figure>
+
+<h2>Excel or Google Sheets</h2>
+<ol class="steps">
+<li>Open <code>workouts.csv</code>. Excel: double-click it. Google Sheets: File › Import › Upload, then choose <b>Insert new sheet(s)</b>.</li>
+<li>Check the name of the tab with your workouts (for example <code>workouts</code>). Add a new tab and name it <code>Weekly</code>.</li>
+<li>In the Weekly tab, type <code>week</code> in A1 and <code>miles</code> in B1.</li>
+<li>In A2 type the Monday your training started, for example <code>2026-08-24</code>. In A3 type <code>=A2+7</code> and fill it down for as many weeks as you need.</li>
+<li>In B2 paste this and fill it down:
+<pre>=SUMIFS(workouts!D:D, workouts!B:B, "Running", workouts!A:A, "&gt;="&amp;A2, workouts!A:A, "&lt;"&amp;(A2+7))</pre>
+Change <code>workouts</code> if your tab has a different name. Column D is the distance column, B is the type, A is the date.</li>
+<li>Select columns A and B, then Insert › Chart and pick a column chart.</li>
+</ol>
+<p>To count cycling or walking instead, change <code>"Running"</code> to <code>"Cycling"</code> or <code>"Walking"</code>.</p>
+
+<h2>Numbers on Mac or iPhone</h2>
+<p>Numbers does this with a pivot table, no formula needed.</p>
+<ol class="steps">
+<li>Open <code>workouts.csv</code> in Numbers and select the table.</li>
+<li>Choose Organize › Create Pivot Table.</li>
+<li>Put <b>date</b> in Rows and group it by week. Put <b>type</b> in Columns. Put <b>distance</b> in Values as a Sum.</li>
+<li>The Running column now shows your weekly mileage. Select it and add a column chart.</li>
+</ol>
+
+<h2>Two more useful numbers</h2>
+<p><b>Longest run each week</b> (Excel 2019 or later, Google Sheets): in C2,</p>
+<pre>=MAXIFS(workouts!D:D, workouts!B:B, "Running", workouts!A:A, "&gt;="&amp;A2, workouts!A:A, "&lt;"&amp;(A2+7))</pre>
+<p><b>Average pace for the week</b> in minutes per mile or km: in D2,</p>
+<pre>=SUMIFS(workouts!C:C, workouts!B:B, "Running", workouts!A:A, "&gt;="&amp;A2, workouts!A:A, "&lt;"&amp;(A2+7)) / B2</pre>
+<p>The result is decimal minutes: 9.5 means 9:30 per mile.</p>
+<div class="note">The file is rewritten after each workout, so save your chart in a copy (File › Save As) or use the <a href="guide-sheets.html">Google Sheets log</a>, which keeps adding rows to the same sheet.</div>
+<p class="next">Next guide: <a href="guide-sheets.html">A training log that fills itself</a> · <a href="./#guides">All guides</a></p>
+</main>
+<footer><div class="wrap">RunnerSync by Sunjin Pak · <a href="privacy.html">Privacy policy</a> · <a href="help.html">Help</a> · <a href="mailto:runsyncsupport@gmail.com">runsyncsupport@gmail.com</a></div></footer>
+</body></html>

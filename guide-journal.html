@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keep a training journal in Notes | RunnerSync</title><link rel="stylesheet" href="style.css?v=20261123a"></head><body>
+<nav><div class="wrap"><a class="brand" href="./"><img src="img/icon-168.png" alt="">RunnerSync</a><a href="./#guides">Guides</a><a href="help.html">Help</a></div></nav>
+<main class="wrap">
+<h1>Keep a training journal in Notes</h1>
+<p class="lead">RunnerSync adds two actions to the Shortcuts app. With one automation, every workout writes a line in a note.</p>
+<p>The two actions:</p>
+<ul>
+<li><b>Get Latest Workout</b> returns one line, for example <code>Running · Nov 19, 2026 at 1:23 PM · 2.50 mi · 24:56 · 148 bpm</code>.</li>
+<li><b>Get Workouts CSV</b> returns the full <code>workouts.csv</code> file.</li>
+</ul>
+
+<h2>Build the automation</h2>
+<ol class="steps">
+<li>In Notes, create a note named <b>Training Log</b>.</li>
+<li>In Shortcuts: Automation › + › <b>Apple Watch Workout</b> › <b>Ends</b> › <b>Run Immediately</b> › Next, then start a new blank automation.</li>
+<li>Add the action <b>Get Latest Workout</b> (RunnerSync).</li>
+<li>Add the action <b>Append to Note</b> (Notes). Set the note to Training Log. The workout line goes in automatically.</li>
+</ol>
+<p>After your next workout, the note gains a line. Add how it felt by hand afterwards and you have a real training diary.</p>
+
+<h2>Other ideas with the same actions</h2>
+<ul>
+<li><b>Markdown journal</b> (Obsidian and similar apps): use <b>Append to Text File</b> instead of Append to Note and pick a file in your vault folder.</li>
+<li><b>Tell a running partner</b>: Get Latest Workout › <b>Send Message</b>.</li>
+<li><b>Weekly backup</b>: a Time of Day automation on Sunday night › Get Workouts CSV › <b>Save File</b> to a folder, so you keep a dated copy of each week.</li>
+</ul>
+<p class="next">Next guide: <a href="guide-routes.html">Use your routes elsewhere</a> · <a href="./#guides">All guides</a></p>
+</main>
+<footer><div class="wrap">RunnerSync by Sunjin Pak · <a href="privacy.html">Privacy policy</a> · <a href="help.html">Help</a> · <a href="mailto:runsyncsupport@gmail.com">runsyncsupport@gmail.com</a></div></footer>
+</body></html>

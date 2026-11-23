@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up RunnerSync | RunnerSync</title><link rel="stylesheet" href="style.css?v=20261123a"></head><body>
+<nav><div class="wrap"><a class="brand" href="./"><img src="img/icon-168.png" alt="">RunnerSync</a><a href="./#guides">Guides</a><a href="help.html">Help</a></div></nav>
+<main class="wrap">
+<h1>Set up RunnerSync</h1>
+<p class="lead">Two minutes, once. After that your files update on their own.</p>
+<h2>1. Allow Health access</h2>
+<ol class="steps">
+<li>Open RunnerSync and tap <b>Allow Health Access</b>.</li>
+<li>On the Health screen tap <b>Turn On All</b>, then <b>Allow</b>. If you skip a category (heart rate, routes, running metrics), that column stays empty.</li>
+<li>RunnerSync reads your full workout history and shows how many workouts it exported.</li>
+</ol>
+
+<h2>2. Find your files</h2>
+<p>Open the Files app › <b>iCloud Drive › RunnerSync</b>. If you don't use iCloud Drive, look in <b>On My iPhone › RunnerSync</b>.</p>
+<ul>
+<li><code>workouts.csv</code>: one row per workout. Opens in Numbers, Excel and Google Sheets.</li>
+<li><code>workouts.json</code>: the same data for scripts and automations.</li>
+<li><code>Routes</code> folder: one GPX file per outdoor workout, named like <code>2026-11-19_1323_Running.gpx</code>.</li>
+</ul>
+<p>On a Mac the same folder is in Finder › iCloud Drive › RunnerSync. On Windows use iCloud for Windows or icloud.com.</p>
+
+<h2>3. Pick units and format</h2>
+<p>RunnerSync › Settings (gear icon) › <b>Units and file format</b>.</p>
+<ul>
+<li><b>Distance</b>: Automatic follows your iPhone region. Or choose Kilometers or Miles.</li>
+<li><b>CSV separator</b>: Comma, or Semicolon for Excel in most of Europe and South America (where the comma is the decimal mark).</li>
+<li><b>Save GPS routes (GPX)</b>: turn off if you don't need route files.</li>
+</ul>
+
+<h2>What is in each row</h2>
+<table>
+<tr><td><code>date</code></td><td>Start time, <code>yyyy-mm-dd hh:mm</code></td></tr>
+<tr><td><code>type</code></td><td>Running, Walking, Cycling, Swimming and so on</td></tr>
+<tr><td><code>duration_min</code></td><td>Minutes</td></tr>
+<tr><td><code>distance_km</code> or <code>distance_mi</code></td><td>Distance in your unit</td></tr>
+<tr><td><code>pace_min_per_km</code> or <code>pace_min_per_mi</code></td><td>Pace as minutes:seconds</td></tr>
+<tr><td><code>avg_hr</code>, <code>max_hr</code></td><td>Heart rate, beats per minute</td></tr>
+<tr><td><code>calories_kcal</code></td><td>Active calories</td></tr>
+<tr><td><code>elevation_gain_m</code> or <code>_ft</code></td><td>Climbing</td></tr>
+<tr><td><code>cadence_spm</code></td><td>Steps per minute (runs)</td></tr>
+<tr><td><code>power_w</code></td><td>Running power, watts</td></tr>
+<tr><td><code>stride_m</code></td><td>Stride length, meters</td></tr>
+<tr><td><code>vertical_oscillation_cm</code>, <code>ground_contact_ms</code></td><td>Running form metrics</td></tr>
+<tr><td><code>indoor</code></td><td>yes for treadmill and indoor workouts</td></tr>
+<tr><td><code>source</code></td><td>The device or app that recorded the workout</td></tr>
+</table>
+<p>Running power, stride and form metrics come from Apple Watch models that record them. Older watches leave those columns empty.</p>
+
+<div class="note">When does it update? Health tells RunnerSync about each new workout. Health data is locked while your iPhone is locked, so the files update the next time you unlock it.</div>
+<p class="next">Next guide: <a href="guide-weekly.html">Chart your weekly mileage</a> · <a href="./#guides">All guides</a></p>
+</main>
+<footer><div class="wrap">RunnerSync by Sunjin Pak · <a href="privacy.html">Privacy policy</a> · <a href="help.html">Help</a> · <a href="mailto:runsyncsupport@gmail.com">runsyncsupport@gmail.com</a></div></footer>
+</body></html>

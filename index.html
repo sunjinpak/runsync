@@ -1,43 +1,50 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RunnerSync: Apple Watch workouts to CSV, automatically</title><link rel="stylesheet" href="style.css"></head><body>
-<img class="icon" src="icon.png" alt="RunnerSync icon">
-<h1>RunnerSync</h1>
-<p>Your Apple Watch workouts as a spreadsheet, updated automatically. One-time purchase, no account, no subscription, no server.</p>
+<title>RunnerSync: Apple Watch workouts to CSV, automatically</title>
+<meta name="description" content="RunnerSync saves your Apple Watch workouts as a spreadsheet in iCloud Drive and updates it after every workout. One-time purchase, no account, no server.">
+<link rel="stylesheet" href="style.css?v=20261123a"></head><body>
+<nav><div class="wrap"><a class="brand" href="./"><img src="img/icon-168.png" alt="">RunnerSync</a><a href="#guides">Guides</a><a href="help.html">Help</a></div></nav>
 
+<header class="hero"><div class="wrap">
+<img class="icon" src="img/icon-168.png" alt="RunnerSync icon">
+<h1>Your Apple Watch workouts, in a spreadsheet</h1>
+<p class="lead">RunnerSync saves every workout from Apple Health to a CSV file in your iCloud Drive and updates it after each workout. One-time purchase. No account, no subscription, no server.</p>
+<p><span class="status">Coming soon to the App Store for iPhone</span></p>
+<div class="shots">
+<img src="img/1_home.jpg" alt="RunnerSync home screen listing recent runs and walks">
+<img src="img/2_sheet.jpg" alt="Google Sheet with one row per workout">
+<img src="img/3_email.jpg" alt="Email with workouts.csv attached, sent after a run">
+</div>
+</div></header>
+
+<main class="wrap">
 <h2>What it does</h2>
 <ul>
-<li>Saves every workout from Apple Health to <b>iCloud Drive › RunnerSync</b>: <code>workouts.csv</code> (Numbers, Excel, Google Sheets), <code>workouts.json</code>, and one GPX file per outdoor route.</li>
+<li>Saves your full workout history to <b>iCloud Drive › RunnerSync</b>: <code>workouts.csv</code> (Numbers, Excel, Google Sheets), <code>workouts.json</code>, and one GPX file per outdoor route.</li>
 <li>Updates by itself after each workout. You don't need to open the app.</li>
-<li>Includes distance, pace, heart rate, calories, elevation gain, cadence, running power, stride length, vertical oscillation and ground contact time.</li>
+<li>Each row has date, type, duration, distance, pace, average and max heart rate, calories, elevation gain, cadence, running power, stride length, vertical oscillation and ground contact time.</li>
 <li>Kilometers or miles, comma or semicolon CSV (for Excel in Europe and South America), 9 languages.</li>
-<li>Optional: email the file after each workout, a fully automatic email after each workout (Gmail or the Shortcuts app), or a row per workout in your own Google Sheet.</li>
+<li>Optional: an email after each workout (Gmail or the Shortcuts app), or a new row in your own Google Sheet.</li>
 </ul>
 
-<h2>Getting started</h2>
-<ol>
-<li>Open RunnerSync and tap <b>Allow Health Access</b>, then <b>Turn On All</b>.</li>
-<li>Open the Files app › iCloud Drive › RunnerSync.</li>
-<li>Keep working out. The files update after each workout.</li>
-</ol>
-
-<h2>Automatic email after each workout</h2>
-<p><b>Gmail:</b> RunnerSync › Settings › Connect Gmail. After every workout RunnerSync sends workouts.csv from your own Gmail. It can only send; it cannot read your email.</p>
-<p><b>Any other email (Outlook, iCloud Mail and more):</b></p>
-<ol>
-<li>On your iPhone, add the <a href="https://www.icloud.com/shortcuts/cac16775290b4ae6bf577e9b2ff79f00">RunnerSync Email shortcut</a> and pick your email address when asked. Your address must be saved in Contacts first (for example on your own card in the Contacts app).</li>
-<li>Shortcuts app › Automation › + › Apple Watch Workout › Ends › Run Immediately › Next.</li>
-<li>Choose RunnerSync Email. Done.</li>
-</ol>
-
-<h2>Troubleshooting</h2>
-<ul>
-<li><b>The file didn't update.</b> Health data is locked while your iPhone is locked. Unlock it, or open RunnerSync and pull down to sync.</li>
-<li><b>No workouts or missing values.</b> Settings › Health › Data Access &amp; Devices › RunnerSync › Turn On All.</li>
-<li><b>Background updates stopped.</b> Settings › General › Background App Refresh › RunnerSync on.</li>
-<li><b>On a Mac or PC.</b> Mac: Finder › iCloud Drive › RunnerSync. Windows: iCloud for Windows or icloud.com.</li>
+<h2 id="guides">Guides</h2>
+<p>Step-by-step ways to use your workout data. Each one takes a few minutes.</p>
+<ul class="guides">
+<li><a href="guide-start.html"><span class="n">01</span><span><b>Set up RunnerSync</b><span class="d">Allow Health access, find your files, open them on a Mac or PC.</span></span></a></li>
+<li><a href="guide-weekly.html"><span class="n">02</span><span><b>Chart your weekly mileage</b><span class="d">Total running distance per week in Numbers, Excel or Google Sheets.</span></span></a></li>
+<li><a href="guide-sheets.html"><span class="n">03</span><span><b>A training log that fills itself</b><span class="d">One new row in Google Sheets after every workout, with a chart that keeps up.</span></span></a></li>
+<li><a href="guide-email.html"><span class="n">04</span><span><b>Send every run to your coach</b><span class="d">Automatic email after each workout, from Gmail or any mail app.</span></span></a></li>
+<li><a href="guide-ai.html"><span class="n">05</span><span><b>Ask an AI about your training</b><span class="d">Upload workouts.csv to ChatGPT, Claude or Gemini and ask about trends.</span></span></a></li>
+<li><a href="guide-journal.html"><span class="n">06</span><span><b>Keep a training journal in Notes</b><span class="d">A Shortcuts automation adds one line per workout to a note.</span></span></a></li>
+<li><a href="guide-routes.html"><span class="n">07</span><span><b>Use your routes elsewhere</b><span class="d">Open the GPX files in Strava, Garmin Connect, Google Earth and more.</span></span></a></li>
 </ul>
+<p>Want to try the guides before you have the app? Download the <a href="sample/workouts-sample.csv">sample workouts.csv</a> (12 weeks of made-up marathon training).</p>
+
+<h2>Private by design</h2>
+<p>RunnerSync only reads Health data and never changes it. Your files stay on your iPhone and in your own iCloud Drive. The developer has no server and cannot see your workouts. Read the <a href="privacy.html">privacy policy</a>.</p>
 
 <h2>Contact</h2>
-<p>Questions or feature requests: <a href="mailto:runsyncsupport@gmail.com">runsyncsupport@gmail.com</a></p>
-<p class="muted"><a href="privacy.html">Privacy policy</a></p>
+<p>Questions or feature requests: <a href="mailto:runsyncsupport@gmail.com">runsyncsupport@gmail.com</a>. Problems? See <a href="help.html">Help</a>.</p>
+</main>
+
+<footer><div class="wrap">RunnerSync by Sunjin Pak · <a href="privacy.html">Privacy policy</a> · <a href="help.html">Help</a> · <a href="mailto:runsyncsupport@gmail.com">runsyncsupport@gmail.com</a></div></footer>
 </body></html>

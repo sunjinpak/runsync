@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A training log that fills itself | RunnerSync</title><link rel="stylesheet" href="style.css?v=20261123a"></head><body>
+<nav><div class="wrap"><a class="brand" href="./"><img src="img/icon-168.png" alt="">RunnerSync</a><a href="./#guides">Guides</a><a href="help.html">Help</a></div></nav>
+<main class="wrap">
+<h1>A training log that fills itself</h1>
+<p class="lead">Connect Google Sheets once. After every workout a new row appears in a sheet in your own Google Drive, and any chart built on it updates too.</p>
+<h2>1. Connect</h2>
+<ol class="steps">
+<li>RunnerSync › Settings › <b>Google Sheets</b> › <b>Connect Google Sheets</b>.</li>
+<li>Sign in to Google and allow access. RunnerSync asks only for the <code>drive.file</code> permission, so it can see the one sheet it creates and nothing else in your Drive.</li>
+<li>RunnerSync creates <b>RunnerSync Workouts</b> in your Drive, adds your history, and from then on adds one row after each workout. Tap <b>Open RunnerSync Workouts sheet</b> to see it.</li>
+</ol>
+
+<h2>2. Add a chart that keeps up</h2>
+<ol class="steps">
+<li>In the sheet, add a tab named <code>Weekly</code>. Type <code>week</code> in A1 and <code>distance</code> in B1.</li>
+<li>In A2 type the Monday your training started. In A3 type <code>=A2+7</code> and fill down through race week.</li>
+<li>In B2 paste this and fill down:
+<pre>=SUMIFS(Workouts!D:D, Workouts!B:B, "Running", Workouts!A:A, "&gt;="&amp;A2, Workouts!A:A, "&lt;"&amp;(A2+7))</pre></li>
+<li>Select A:B and Insert › Chart › Column chart.</li>
+</ol>
+<p>Weeks that haven't happened yet show 0, and fill in as you run. Build anything else on the Workouts tab the same way: a heart rate trend, monthly totals, a filter view of long runs.</p>
+
+<h2>3. Share it</h2>
+<p>Tap Share in Google Sheets and add your coach or training partner as a viewer. They always see the latest workouts without you sending anything.</p>
+
+<div class="note">Good to know
+<ul>
+<li>Don't type in the Workouts tab. RunnerSync adds rows at the bottom. Put your own notes and formulas in other tabs.</li>
+<li>Pace is saved as text (like 9:02) so Sheets doesn't read it as a time of day. For averages, use duration divided by distance, as in the <a href="guide-weekly.html">weekly mileage guide</a>.</li>
+<li>Renaming or moving the sheet is fine. If you delete it, RunnerSync creates a new one after the next workout.</li>
+<li>To stop: RunnerSync › Settings › Google Sheets › Disconnect. The sheet stays in your Drive.</li>
+</ul></div>
+<p class="next">Next guide: <a href="guide-email.html">Send every run to your coach</a> · <a href="./#guides">All guides</a></p>
+</main>
+<footer><div class="wrap">RunnerSync by Sunjin Pak · <a href="privacy.html">Privacy policy</a> · <a href="help.html">Help</a> · <a href="mailto:runsyncsupport@gmail.com">runsyncsupport@gmail.com</a></div></footer>
+</body></html>
